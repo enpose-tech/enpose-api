@@ -25,7 +25,7 @@ path = "example/example.rs"
 # Network discovery and pose streaming. Gated behind the default `net`
 # feature so the wire types can be built for targets without a sockets
 # stack (e.g. wasm32) via `default-features = false`.
-if-addrs = { version = "0.13", optional = true }
+if-addrs = { version = "0.15", optional = true }
 
 [features]
 default = ["net"]
