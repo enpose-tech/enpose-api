@@ -240,9 +240,8 @@ class MarkerPose:
 
     The standard marker carries four. A lower count means some were occluded
     or could not be decoded, so the pose was fitted from a reduced set of
-    points and is correspondingly biased; ``0`` means the pose was carried
-    purely by prediction. Filter on this value to reject poses computed from
-    a partial view.
+    points and is correspondingly biased. Filter on this value to reject poses
+    computed from a partial view.
     """
 
 

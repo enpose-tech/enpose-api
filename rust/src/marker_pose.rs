@@ -73,9 +73,6 @@ pub struct MarkerPose {
     /// them were occluded or could not be decoded, and the pose was fitted
     /// from a reduced — and less symmetric — set of points, which biases it.
     /// Filter on this value to reject poses computed from a partial view.
-    ///
-    /// It is `0` on a pose carried purely by prediction, where no emitter was
-    /// measured at all in this update.
     pub observed_emitters: u8,
 }
 

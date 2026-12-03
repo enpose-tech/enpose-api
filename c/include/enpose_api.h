@@ -77,8 +77,7 @@ typedef struct EnposeMarkerPose {
      * Number of marker emitters (LEDs) whose measurements contributed to this
      * pose. The standard marker carries four; a lower count means some were
      * occluded or could not be decoded, so the pose was fitted from a reduced
-     * set of points and might be correspondingly biased. 0 on a pose carried purely
-     * by prediction. Filter on this to reject poses from a partial view.
+     * set of points and might be correspondingly biased.
      */
     uint8_t observed_emitters;
 } EnposeMarkerPose;
